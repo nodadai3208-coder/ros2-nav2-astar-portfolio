@@ -1,0 +1,13 @@
+<sdf version="1.8">
+  <model name="small_box">
+    <static>true</static>
+    <link name="body">
+      <collision name="collision">
+        <geometry><box><size>0.30 0.30 0.50</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.30 0.30 0.50</size></box></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>astar_grid_planner</name>
+  <version>0.1.0</version>
+  <description>Four-connected A* planning on a ROS 2 occupancy grid.</description>
+  <maintainer email="maintainer@example.com">JetAcker A* project</maintainer>
+  <license>All rights reserved</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>rclcpp</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+  <test_depend>rclpy</test_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
